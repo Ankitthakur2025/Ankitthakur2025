@@ -24,7 +24,7 @@ I'm an **M.Sc. Computer Science graduate** and a **.NET Developer Intern** at S.
 
 ### GitHub activity
 
-[![Ankit Thakur's public GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ankitthakur2025&theme=github-compact&hide_border=true)](https://github.com/Ankitthakur2025#contribution-activity)
+[![Ankit Thakur's public GitHub contribution calendar](https://ghchart.rshah.org/0969da/Ankitthakur2025)](https://github.com/Ankitthakur2025#contribution-activity)
 
 ### Languages and tools
 
